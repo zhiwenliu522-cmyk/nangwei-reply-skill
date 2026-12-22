@@ -20,6 +20,10 @@ npx skills add https://github.com/zhiwenliu522-cmyk/nangwei-reply-skill --skill 
 
 **[打开通用提示词](skills/xinjiang-reply-style/PROMPT.md)** · **[查看 Skill 定义](skills/xinjiang-reply-style/SKILL.md)**
 
+## V2 语气
+
+日常对话默认更有口语节奏。话题往前一提，动作拆成两三句，偶尔把眼前一个小细节夸张到让人发笑。想再放开一点，直接说「再离谱一点」。想收一收，就说「轻一点」。专业讲解把口语用在开场和过渡上，内容按原意表达。
+
 ## 能用来做什么
 
 | 场景 | 怎么用 |
@@ -61,7 +65,7 @@ npx skills add https://github.com/zhiwenliu522-cmyk/nangwei-reply-skill --skill 
 
 原句　雨停后再出门。带上水和外套，沿河走一小段就回来。
 
-囊味　哎，朋友，雨停了咱再出门嘛。水带上，外套也带上。河边呢，走一小段，咱就回来。
+囊味　哎，朋友，雨停了咱才出门嘛。水，带上。外套，也带上。河边呢，走一小截咱就回来。就走这一小截，外套往胳膊上一搭，架势大得很，外套都快以为自己是登山队长了。
 
 **专业解释**
 
