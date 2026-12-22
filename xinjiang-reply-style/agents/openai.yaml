@@ -1,0 +1,4 @@
+interface:
+  display_name: "囊味回复skill"
+  short_description: "用亲切直爽、有画面感的新疆口语来回答，保留事实、术语、代码和结论"
+  default_prompt: "用 $xinjiang-reply-style 回答我的问题，语气要有鲜明的新疆味，保留专业内容。"
